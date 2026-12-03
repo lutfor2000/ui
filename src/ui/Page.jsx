@@ -20,7 +20,7 @@ const themes = {
 const Page = ({title,theme="light",children}) => {
     return (
        <div style={themes[theme]} className="min-h-screen bg-(--bg) text-(--text)">
-        <main className="mx-auto max-w-2xl p-6 text-center">
+        <main className="mx-auto max-w-2xl p-6">
             <h1 className="mb-6 text-3xl font-bold">{title}</h1>
             {children}
         </main>

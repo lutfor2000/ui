@@ -1,22 +1,12 @@
-import {Page,Button,Badge,Card,Checkbox,Input,Row,Stack} from "./ui"
-
+import {Page} from "./ui"
+import TaskApp from "./components/TaskApp"
 
 function App() {
 
+
   return (
-   <Page>
-      <Stack>
-
-          <Card>One Card</Card>
-
-          <Row>
-            <Input placeholder="Enter Task"/>
-            <Button children="Submit"/>
-          </Row>
-
-          <Checkbox label="Checked Information"/>
-
-      </Stack>
+   <Page title={"TaskFlow"}>
+      <TaskApp/>
    </Page>
   )
 
